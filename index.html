@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carla Noronha · Exames 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cn-preto: #0A0A0A;
+      --cn-vermelho: #E63946;
+      --cn-rosa: #F0A8B0;
+      --cn-azul: #1B3A52;
+      --cn-azul-claro: #E8F0F5;
+      --cn-bege: #FAF8F5;
+      --cn-cinza-suave: #F2EFEB;
+      --cn-cinza-texto: #4A4A4A;
+      --cn-cinza-claro: #C8C2BA;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--cn-bege);
+      color: var(--cn-preto);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    /* ========== HEADER ========== */
+    header {
+      background: var(--cn-azul);
+      color: white;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 3px solid var(--cn-rosa);
+    }
+    .logo-row { display: flex; align-items: center; gap: 14px; }
+    .logo-cn {
+      width: 44px; height: 44px;
+      background: var(--cn-vermelho);
+      color: white;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 18px;
+      letter-spacing: 0.5px;
+      border-radius: 2px;
+    }
+    .brand-name {
+      font-size: 18px; font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .brand-tagline {
+      font-size: 10px; font-weight: 500;
+      color: var(--cn-rosa);
+      letter-spacing: 2px;
+      margin-top: 2px;
+    }
+    .header-right {
+      font-size: 12px; font-weight: 500;
+      color: var(--cn-rosa);
+      letter-spacing: 1.5px;
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 70px 24px 30px;
+      text-align: center;
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--cn-vermelho);
+      letter-spacing: 3px;
+      margin-bottom: 14px;
+    }
+    .hero-title {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--cn-preto);
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+    .hero-title span { color: var(--cn-vermelho); }
+    .hero-sub {
+      font-size: 17px;
+      color: var(--cn-cinza-texto);
+      max-width: 620px;
+      margin: 0 auto 12px;
+      line-height: 1.5;
+    }
+    .hero-divider {
+      width: 60px; height: 3px;
+      background: var(--cn-rosa);
+      margin: 26px auto;
+      border-radius: 2px;
+    }
+
+    /* ========== CARDS DE ENTRADA ========== */
+    .cards {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 24px 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 36px 26px 30px;
+      text-align: center;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      box-shadow: 0 2px 12px rgba(10,10,10,0.04);
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 6px;
+      background: var(--card-accent);
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 28px rgba(10,10,10,0.10);
+      border-color: var(--card-accent);
+    }
+    .card-fq    { --card-accent: var(--cn-azul); }
+    .card-mat   { --card-accent: var(--cn-vermelho); }
+    .card-ambas { --card-accent: var(--cn-rosa); }
+
+    .card-icon {
+      width: 56px; height: 56px;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 18px;
+      font-size: 24px; font-weight: 800;
+      color: white;
+      background: var(--card-accent);
+      border-radius: 4px;
+      letter-spacing: 0.5px;
+    }
+    .card-title {
+      font-size: 22px; font-weight: 800;
+      color: var(--cn-preto);
+      margin-bottom: 8px;
+      letter-spacing: 0.3px;
+    }
+    .card-sub {
+      font-size: 13px;
+      color: var(--cn-cinza-texto);
+      margin-bottom: 22px;
+      min-height: 36px;
+    }
+    .card-cta {
+      display: inline-block;
+      padding: 10px 22px;
+      background: var(--card-accent);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      border-radius: 4px;
+    }
+
+    /* ========== MOTTO ========== */
+    .motto {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 24px 60px;
+      text-align: center;
+      color: var(--cn-cinza-texto);
+      font-size: 14px;
+      letter-spacing: 4px;
+      font-weight: 600;
+    }
+    .motto-bar {
+      width: 24px; height: 1px;
+      background: var(--cn-cinza-claro);
+      display: inline-block;
+      vertical-align: middle;
+      margin: 0 14px;
+    }
+
+    /* ========== FOOTER ========== */
+    footer {
+      background: var(--cn-preto);
+      color: white;
+      padding: 26px 24px;
+      text-align: center;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+    footer .accent { color: var(--cn-vermelho); font-weight: 700; }
+
+    /* ========== MODAL DE PASSWORD ========== */
+    .modal-bg {
+      position: fixed; inset: 0;
+      background: rgba(10,10,10,0.5);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      backdrop-filter: blur(4px);
+    }
+    .modal-bg.show { display: flex; }
+    .modal {
+      background: white;
+      max-width: 420px;
+      width: 90%;
+      padding: 36px 30px 30px;
+      border-radius: 12px;
+      border-top: 6px solid var(--modal-accent, var(--cn-vermelho));
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+    .modal h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--cn-preto);
+      margin-bottom: 8px;
+    }
+    .modal p {
+      font-size: 14px;
+      color: var(--cn-cinza-texto);
+      margin-bottom: 22px;
+    }
+    .modal input {
+      width: 100%;
+      padding: 14px 16px;
+      font-size: 15px;
+      font-family: inherit;
+      border: 2px solid var(--cn-cinza-claro);
+      border-radius: 6px;
+      margin-bottom: 14px;
+      outline: none;
+      transition: border-color 0.18s;
+    }
+    .modal input:focus { border-color: var(--modal-accent, var(--cn-vermelho)); }
+    .modal button {
+      width: 100%;
+      padding: 13px;
+      background: var(--modal-accent, var(--cn-vermelho));
+      color: white;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 1.5px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: opacity 0.18s;
+    }
+    .modal button:hover { opacity: 0.9; }
+    .modal-error {
+      color: var(--cn-vermelho);
+      font-size: 13px;
+      margin-top: 8px;
+      min-height: 18px;
+      font-weight: 600;
+    }
+    .modal-cancel {
+      display: block;
+      margin: 14px auto 0;
+      background: none;
+      border: none;
+      color: var(--cn-cinza-texto);
+      font-size: 12px;
+      letter-spacing: 1px;
+      cursor: pointer;
+      font-family: inherit;
+      padding: 6px;
+    }
+    .modal-cancel:hover { color: var(--cn-preto); }
+
+    /* ========== RESPONSIVO ========== */
+    @media (max-width: 600px) {
+      .hero { padding-top: 50px; }
+      .hero-title { font-size: 32px; }
+      .hero-sub { font-size: 15px; }
+      .cards { grid-template-columns: 1fr; padding: 20px 16px 40px; }
+      .card { padding: 28px 22px; }
+      .brand-name { font-size: 15px; }
+      header { padding: 12px 16px; }
+      .motto { font-size: 11px; letter-spacing: 2px; }
+      .motto-bar { width: 16px; margin: 0 8px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-row">
+      <div class="logo-cn">CN</div>
+      <div>
+        <div class="brand-name">CARLA NORONHA</div>
+        <div class="brand-tagline">FOCUS · PLAN · SUCCEED</div>
+      </div>
+    </div>
+    <div class="header-right">EXAMES 2026</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-eyebrow">RUMO AO EXAME NACIONAL</div>
+    <h1 class="hero-title">Preparação <span>cirúrgica</span><br>para os teus exames.</h1>
+    <p class="hero-sub">
+      Aqui vais encontrar os apontamentos, exercícios e materiais para a tua preparação.
+      Estuda com método. Estuda com a Carlinha.
+    </p>
+    <div class="hero-divider"></div>
+  </section>
+
+  <section class="cards">
+    <div class="card card-fq" onclick="abrirModal('fq')">
+      <div class="card-icon">FQ</div>
+      <div class="card-title">Física e Química</div>
+      <div class="card-sub">11.º ano · Exame Nacional 25 de junho</div>
+      <span class="card-cta">ENTRAR</span>
+    </div>
+
+    <div class="card card-mat" onclick="abrirModal('mat')">
+      <div class="card-icon">M</div>
+      <div class="card-title">Matemática A</div>
+      <div class="card-sub">12.º ano · Exame Nacional 23 de junho</div>
+      <span class="card-cta">ENTRAR</span>
+    </div>
+
+    <div class="card card-ambas" onclick="abrirModal('ambas')">
+      <div class="card-icon">★</div>
+      <div class="card-title">Ambas as disciplinas</div>
+      <div class="card-sub">Acesso a FQ 11.º e Matemática A 12.º</div>
+      <span class="card-cta">ENTRAR</span>
+    </div>
+  </section>
+
+  <div class="motto">
+    FOCA <span class="motto-bar"></span> PLANEIA <span class="motto-bar"></span> CONQUISTA
+  </div>
+
+  <footer>
+    © 2026 · CENTRO <span class="accent">CARLA NORONHA</span> · TODOS OS DIREITOS RESERVADOS
+  </footer>
+
+  <!-- Modal de password -->
+  <div class="modal-bg" id="modal">
+    <div class="modal" id="modal-box">
+      <h3 id="modal-title">Acesso · FQ</h3>
+      <p id="modal-desc">Introduz a tua palavra-passe de acesso.</p>
+      <form id="modal-form" onsubmit="return verificar(event)">
+        <input type="password" id="senha" placeholder="palavra-passe" autocomplete="off" autofocus />
+        <button type="submit">CONTINUAR</button>
+        <div class="modal-error" id="erro"></div>
+      </form>
+      <button class="modal-cancel" onclick="fecharModal()">cancelar</button>
+    </div>
+  </div>
+
+  <script>
+    // ============================================
+    // CONFIGURAÇÃO DE ACESSO
+    // ----------------------------------------------
+    // Edita as 3 palavras-passe e os 3 links abaixo
+    // quando tiveres o Google Drive pronto.
+    // ============================================
+    const ACESSOS = {
+      fq: {
+        senha: 'foton.fq',
+        url: 'https://drive.google.com/drive/folders/1mTzgrG0QCUHdpn3skPjGROCabb60FAG7',
+        titulo: 'Acesso · FQ 11.º',
+        accent: '#1B3A52'
+      },
+      mat: {
+        senha: 'deriva.mat',
+        url: 'https://drive.google.com/drive/folders/14YTANZl3CCJpIL2EgCJ2I6h3AyD7Qkmc',
+        titulo: 'Acesso · Matemática A 12.º',
+        accent: '#E63946'
+      },
+      ambas: {
+        senha: 'carla.cn',
+        url: 'https://drive.google.com/drive/folders/1nglzMPbsl3zCVHzYeJnxOkmm9WfWuW42',
+        titulo: 'Acesso · Ambas as Disciplinas',
+        accent: '#F0A8B0'
+      }
+    };
+
+    let acessoAtivo = null;
+
+    function abrirModal(tipo) {
+      acessoAtivo = tipo;
+      const a = ACESSOS[tipo];
+      document.getElementById('modal-title').innerText = a.titulo;
+      document.getElementById('modal-box').style.setProperty('--modal-accent', a.accent);
+      document.getElementById('senha').value = '';
+      document.getElementById('erro').innerText = '';
+      document.getElementById('modal').classList.add('show');
+      setTimeout(() => document.getElementById('senha').focus(), 100);
+    }
+    function fecharModal() {
+      document.getElementById('modal').classList.remove('show');
+      acessoAtivo = null;
+    }
+    function verificar(e) {
+      e.preventDefault();
+      if (!acessoAtivo) return false;
+      const introduzida = document.getElementById('senha').value.trim();
+      const correta = ACESSOS[acessoAtivo].senha;
+      if (introduzida === correta) {
+        window.location.href = ACESSOS[acessoAtivo].url;
+      } else {
+        document.getElementById('erro').innerText = 'Palavra-passe incorreta. Tenta de novo.';
+        document.getElementById('senha').focus();
+        document.getElementById('senha').select();
+      }
+      return false;
+    }
+    document.getElementById('modal').addEventListener('click', (e) => {
+      if (e.target.id === 'modal') fecharModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') fecharModal();
+    });
+  </script>
+</body>
+</html>
