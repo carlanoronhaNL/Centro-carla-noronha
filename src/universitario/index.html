@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cálculo, Álgebra, Probabilidades e Estatística | CN Science Academy</title>
+<meta name="description" content="Apoio em Matemática do ensino superior: Cálculo, Álgebra, Probabilidades e Estatística, para frequências e exames. Em preparação na CN Science Academy." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0A4152" />
+<link rel="canonical" href="https://carlanoronha.pt/universitario/" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="CN Science Academy" />
+<meta property="og:locale" content="pt_PT" />
+<meta property="og:url" content="https://carlanoronha.pt/universitario/" />
+<meta property="og:title" content="Cálculo, Álgebra, Probabilidades e Estatística · CN Science Academy" />
+<meta property="og:description" content="Matemática do ensino superior, ao teu ritmo: apoio a frequências e exames com o método e o acompanhamento do Workspace CN." />
+<meta name="twitter:card" content="summary" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "CN Science Academy", "item": "https://carlanoronha.pt/" },
+    { "@type": "ListItem", "position": 2, "name": "Universitário", "item": "https://carlanoronha.pt/universitario/" }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --teal: #0A4152;
+    --teal-deep: #063A49;
+    --terracotta: #C34F35;
+    --terracotta-deep: #A83E27;
+    --pink: #EAA1A2;
+    --cream: #FAF7F2;
+    --card: #FFFFFF;
+    --ink: #14262B;
+    --ink-soft: #4E5C60;
+    --line: #E4DED3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, .serif { font-family: 'Fraunces', Georgia, serif; }
+  a { color: inherit; }
+  section[id] { scroll-margin-top: 84px; }
+  :focus-visible { outline: 2.5px solid var(--terracotta); outline-offset: 3px; }
+
+  /* ============ HEADER ============ */
+  header {
+    background: var(--teal);
+    padding: 18px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand-mark {
+    width: 42px; height: 42px;
+    background: var(--terracotta);
+    color: white;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Fraunces', serif; font-weight: 700; font-size: 17px;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+  .brand-name { color: white; font-size: 15px; font-weight: 700; letter-spacing: 0.4px; white-space: nowrap; }
+  .brand-tag { color: var(--pink); font-size: 9px; font-weight: 600; letter-spacing: 2px; margin-top: 2px; }
+  nav { display: flex; gap: 34px; }
+  nav a {
+    color: rgba(255,255,255,0.72); text-decoration: none;
+    font-size: 14px; font-weight: 500; padding-bottom: 4px;
+    border-bottom: 2px solid transparent; transition: color 0.15s, border-color 0.15s;
+  }
+  nav a:hover, nav a.active { color: white; border-color: var(--terracotta); }
+  .head-cta {
+    background: var(--terracotta); color: white; text-decoration: none;
+    padding: 11px 20px; border-radius: 7px; font-size: 13px; font-weight: 700;
+    letter-spacing: 0.5px; white-space: nowrap; transition: background 0.15s, transform 0.15s;
+  }
+  .head-cta:hover { background: var(--terracotta-deep); transform: translateY(-1px); }
+  .head-cta .short { display: none; }
+  header :focus-visible { outline-color: white; }
+
+  /* ============ HERO ============ */
+  .hero {
+    max-width: 1180px; margin: 0 auto;
+    padding: 64px 32px 40px;
+    display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px;
+    align-items: center;
+  }
+  .hero-eyebrow {
+    font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--ink-soft);
+    display: flex; align-items: center; gap: 12px; margin-bottom: 18px;
+  }
+  .hero-eyebrow::after { content: ''; flex: 1; max-width: 60px; height: 1px; background: var(--line); }
+  .hero h1 {
+    font-size: 52px; font-weight: 600; line-height: 1.08; color: var(--ink); margin-bottom: 22px;
+  }
+  .hero h1 em { font-style: normal; color: var(--terracotta); }
+  .hero-sub { font-size: 16px; color: var(--ink-soft); line-height: 1.65; max-width: 540px; margin-bottom: 22px; }
+  .hero-methods {
+    font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--ink-soft);
+    padding-top: 20px; border-top: 1px solid var(--line); display: inline-block;
+  }
+
+  .hero-visual { position: relative; aspect-ratio: 4/3; border-radius: 18px; overflow: hidden; }
+  .hero-visual svg { width: 100%; height: 100%; display: block; }
+  .hero-script {
+    position: absolute; top: 14%; right: 8%; max-width: 62%;
+    font-family: 'Caveat', cursive; font-size: 26px; color: white;
+    line-height: 1.25; text-align: right; text-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  }
+
+  /* ============ CARTÕES PRINCIPAIS (as duas portas) ============ */
+  .primary-cards {
+    max-width: 1180px; margin: 8px auto 0; padding: 0 32px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+  }
+  .pcard {
+    border-radius: 16px; padding: 38px 36px;
+    display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center;
+  }
+  .pcard-workspace { background: var(--teal); }
+  .pcard-biblioteca { background: transparent; border: 1px dashed #CFC6B6; }
+  .pcard-icon {
+    width: 52px; height: 52px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; margin-bottom: 18px;
+  }
+  .pcard-workspace .pcard-icon { background: var(--terracotta); color: white; }
+  .pcard-biblioteca .pcard-icon { background: var(--teal); color: white; }
+  .pcard h3 { font-size: 23px; font-weight: 600; margin-bottom: 10px; }
+  .pcard-workspace h3 { color: white; }
+  .pcard-biblioteca h3 { color: var(--ink); }
+  .pcard p { font-size: 14px; line-height: 1.55; margin-bottom: 22px; max-width: 300px; }
+  .pcard-workspace p { color: rgba(255,255,255,0.8); }
+  .pcard-biblioteca p { color: var(--ink-soft); }
+  .pcard-cta {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 22px; border-radius: 7px; font-size: 13px; font-weight: 700;
+    letter-spacing: 0.5px; cursor: pointer; border: none; font-family: inherit;
+    transition: transform 0.15s, opacity 0.15s;
+  }
+  .pcard-cta:hover { transform: translateY(-1px); opacity: 0.92; }
+  .pcard-chip { display: inline-block; }
+  .pcard-workspace .pcard-cta { background: white; color: var(--teal); }
+  .pcard-list { border-left: 1px solid; padding-left: 24px; align-self: stretch; display: flex; flex-direction: column; justify-content: center; gap: 13px; }
+  .pcard-workspace .pcard-list { border-color: rgba(255,255,255,0.18); }
+  .pcard-biblioteca .pcard-list { border-color: var(--line); }
+  .pcard-list span {
+    font-size: 12.5px; font-weight: 700; letter-spacing: 1px;
+    display: flex; align-items: center; gap: 9px; white-space: nowrap;
+  }
+  .pcard-workspace .pcard-list span { color: rgba(255,255,255,0.92); }
+  .pcard-biblioteca .pcard-list span { color: var(--ink); }
+  .pcard-list span::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--terracotta); flex-shrink: 0; }
+
+  /* ============ SECÇÕES ============ */
+  .section { max-width: 1180px; margin: 0 auto; padding: 64px 32px 8px; }
+  .section-head {
+    font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--ink-soft);
+    display: flex; align-items: center; gap: 12px; margin-bottom: 14px;
+  }
+  .section-head::after { content: ''; flex: 1; max-width: 50px; height: 1px; background: var(--line); }
+  .section-note { font-size: 14.5px; color: var(--ink-soft); line-height: 1.6; max-width: 560px; margin-bottom: 26px; }
+
+  /* ============ AS LINHAS CN ============ */
+  .lines { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .line {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 28px 26px 30px; display: flex; flex-direction: column;
+  }
+  .line.on { border-top: 4px solid var(--terracotta); }
+  .line.soon { background: transparent; border-style: dashed; border-color: #CFC6B6; }
+  .line-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+  .line-level { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; color: var(--ink-soft); }
+  .chip {
+    font-size: 10.5px; font-weight: 700; letter-spacing: 1px; white-space: nowrap;
+    padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft);
+  }
+  .chip-on { background: var(--terracotta); border-color: var(--terracotta); color: white; }
+  .line h3 { font-size: 22px; font-weight: 600; margin-bottom: 10px; }
+  .line p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+  .line-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
+  .line-tags span {
+    font-size: 11.5px; font-weight: 500; color: var(--ink-soft);
+    background: var(--cream); border: 1px solid var(--line); border-radius: 6px; padding: 4px 9px;
+  }
+
+  .line-link { margin-top: 18px; font-size: 13px; font-weight: 700; color: var(--terracotta-deep); text-decoration: none; }
+  .line-link:hover { text-decoration: underline; }
+
+  .line-strip {
+    margin-top: 20px; padding: 16px 22px; border: 1px dashed #CFC6B6; border-radius: 12px;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  }
+  .ls-main { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+  .line-strip strong { font-family: 'Fraunces', Georgia, serif; font-size: 18px; font-weight: 600; }
+  .ls-text { font-size: 14px; color: var(--ink-soft); }
+
+  .contact {
+    display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap;
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 30px 34px;
+  }
+  .contact h3 { font-size: 22px; font-weight: 600; margin-bottom: 8px; }
+  .contact p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.6; max-width: 480px; }
+  .contact-actions { display: flex; flex-direction: column; gap: 10px; min-width: 290px; }
+  .btn-wa {
+    background: var(--terracotta); color: white; text-decoration: none; text-align: center;
+    padding: 13px 22px; border-radius: 7px; font-size: 13px; font-weight: 700; letter-spacing: 0.4px;
+    transition: background 0.15s, transform 0.15s;
+  }
+  .btn-wa:hover { background: var(--terracotta-deep); transform: translateY(-1px); }
+  .contact-mail {
+    color: var(--terracotta-deep); text-decoration: none; text-align: center; font-size: 14px; font-weight: 600;
+    padding: 11px 22px; border: 1px solid var(--line); border-radius: 7px; transition: border-color 0.15s;
+  }
+  .contact-mail:hover { border-color: var(--terracotta); }
+  @media (max-width: 860px) {
+    .contact { flex-direction: column; align-items: stretch; }
+    .contact-actions { min-width: 0; }
+  }
+  @media (max-width: 560px) {
+    .contact { padding: 24px 22px; }
+    .contact-mail { word-break: break-all; }
+  }
+
+  /* ============ SOBRE / QUEM ENSINA ============ */
+  .about {
+    display: flex; gap: 22px; align-items: flex-start;
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 28px 30px; max-width: 760px;
+  }
+  .about .brand-mark { width: 52px; height: 52px; font-size: 20px; border-radius: 6px; }
+  .about h3 { font-size: 21px; font-weight: 600; margin-bottom: 6px; }
+  .about p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.65; }
+  .about p + p { margin-top: 10px; }
+  .about p.belief { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 16px; color: var(--ink); margin-top: 14px; }
+  @media (max-width: 560px) {
+    .about { flex-direction: column; gap: 14px; padding: 24px 22px; }
+  }
+
+  /* menu com 5 itens: esconde em ecrãs médios para não apertar o cabeçalho */
+  @media (max-width: 1000px) { nav { display: none; } }
+
+  /* ============ FOOTER ============ */
+  footer {
+    background: var(--teal); color: white; margin-top: 40px;
+    padding: 34px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+  }
+  .footer-brand { display: flex; align-items: center; gap: 14px; }
+  .footer-brand .brand-mark { width: 48px; height: 48px; font-size: 19px; }
+  .footer-brand-text .name { font-family: 'Fraunces', serif; font-size: 19px; font-weight: 600; }
+  .footer-brand-text .tag { color: var(--pink); font-size: 9px; letter-spacing: 2px; margin-top: 2px; }
+  .footer-quote { font-family: 'Fraunces', serif; font-style: italic; font-size: 14.5px; color: rgba(255,255,255,0.88); text-align: center; max-width: 340px; line-height: 1.5; }
+  .footer-quote .who { display: block; font-style: normal; font-size: 11px; letter-spacing: 1px; color: var(--pink); margin-top: 8px; font-family: 'Inter', sans-serif; font-weight: 600; }
+  .footer-rights { font-size: 11px; color: rgba(255,255,255,0.55); letter-spacing: 0.5px; }
+
+  /* ============ RESPONSIVO ============ */
+  @media (max-width: 860px) {
+    nav { display: none; }
+    header { padding: 14px 18px; }
+    .brand-tag { display: none; }
+    .head-cta { padding: 10px 16px; }
+    .head-cta .long { display: none; }
+    .head-cta .short { display: inline; }
+    .hero { grid-template-columns: 1fr; padding-top: 40px; }
+    .hero-visual { display: none; }
+    .hero h1 { font-size: 38px; }
+    .primary-cards { grid-template-columns: 1fr; }
+    .pcard { grid-template-columns: 1fr; }
+    .pcard-list { border-left: none; border-top: 1px solid; padding-left: 0; padding-top: 18px; flex-direction: row; flex-wrap: wrap; }
+    .lines { grid-template-columns: 1fr; }
+    footer { flex-direction: column; text-align: center; }
+  }
+  @media (max-width: 560px) {
+    .hero, .primary-cards, .section { padding-left: 20px; padding-right: 20px; }
+    .pcard { padding: 30px 24px; }
+    .brand-name { font-size: 14px; }
+  }
+
+  /* ============ PÁGINA UNIVERSITÁRIO ============ */
+  a.brand { text-decoration: none; }
+  .crumb { font-size: 12px; font-weight: 600; letter-spacing: 1.5px; color: var(--ink-soft); margin-bottom: 18px; }
+  .crumb a { text-decoration: none; }
+  .crumb a:hover { color: var(--terracotta); }
+  .uni-hero { max-width: 1180px; margin: 0 auto; padding: 56px 32px 12px; }
+  .uni-hero h1 { font-size: 48px; font-weight: 600; line-height: 1.1; margin-bottom: 20px; max-width: 760px; }
+  .uni-hero h1 em { font-style: normal; color: var(--terracotta); }
+  .uni-hero .lead { font-size: 17px; color: var(--ink-soft); line-height: 1.65; max-width: 660px; margin-bottom: 18px; }
+  .uni-hero .for { font-size: 14.5px; color: var(--ink-soft); line-height: 1.6; max-width: 660px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .uni-hero .for strong { color: var(--ink); font-weight: 600; }
+  .uni-state { display: inline-block; margin-bottom: 18px; }
+
+  .areas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .area {
+    background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--terracotta);
+    border-radius: 14px; padding: 28px 26px 30px;
+  }
+  .area h3 { font-size: 24px; font-weight: 600; margin-bottom: 4px; }
+  .area .sub { font-size: 13px; color: var(--ink-soft); margin-bottom: 18px; letter-spacing: 0.3px; }
+  .topics { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+  .topics li { font-size: 14.5px; line-height: 1.45; color: var(--ink); display: flex; gap: 10px; align-items: baseline; }
+  .topics li::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--terracotta); flex-shrink: 0; transform: translateY(-1px); }
+
+  .principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .principle { padding: 4px 4px 0 0; }
+  .principle h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
+  .principle p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.65; }
+  .tagline { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 17px; color: var(--ink-soft); margin: -6px 0 26px; }
+
+  .back { display: inline-block; margin-top: 40px; font-size: 13.5px; font-weight: 700; color: var(--terracotta-deep); text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+
+  @media (max-width: 860px) {
+    .uni-hero { padding-top: 36px; }
+    .uni-hero h1 { font-size: 36px; }
+    .areas, .principles { grid-template-columns: 1fr; }
+    .principles { gap: 22px; }
+  }
+  @media (max-width: 560px) {
+    .uni-hero { padding-left: 20px; padding-right: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="/" aria-label="CN Science Academy, página inicial">
+    <div class="brand-mark">CN</div>
+    <div>
+      <div class="brand-name">CN SCIENCE ACADEMY</div>
+      <div class="brand-tag">FOCUS · PLAN · SUCCEED</div>
+    </div>
+  </a>
+  <nav>
+    <a href="/">Início</a>
+    <a href="/#linhas">Linhas CN</a>
+    <a href="/universitario/" class="active">Universitário</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="head-cta" href="https://cn-workspace.netlify.app"><span class="long">Entrar no Workspace</span><span class="short">Entrar</span> →</a>
+</header>
+
+<main>
+<section class="uni-hero">
+  <div class="crumb"><a href="/">CN SCIENCE ACADEMY</a> · ENSINO SUPERIOR</div>
+  <span class="chip uni-state">EM PREPARAÇÃO</span>
+  <h1>Matemática do ensino superior, <em>ao&nbsp;teu&nbsp;ritmo.</em></h1>
+  <p class="lead">Apoio a frequências e exames em Cálculo, Álgebra, Probabilidades e Estatística, com o método de estudo e o acompanhamento do Workspace CN.</p>
+  <p class="for"><strong>Para quem é:</strong> estudantes de Engenharia, Ciências, Economia e Gestão, nos primeiros anos do curso, que querem estudar com método e perceber, em vez de decorar.</p>
+</section>
+
+<section class="section" id="areas">
+  <div class="section-head">O QUE ESTAMOS A PREPARAR</div>
+  <div class="areas">
+    <article class="area">
+      <h3>Cálculo</h3>
+      <div class="sub">Cálculo Diferencial e Integral</div>
+      <ul class="topics">
+        <li>Limites e continuidade</li>
+        <li>Derivadas e as suas aplicações: extremos, concavidade, Taylor</li>
+        <li>Teoremas de Rolle, Lagrange e Cauchy</li>
+        <li>Primitivas e integrais</li>
+        <li>Sucessões e séries</li>
+      </ul>
+    </article>
+    <article class="area">
+      <h3>Álgebra</h3>
+      <div class="sub">Álgebra Linear</div>
+      <ul class="topics">
+        <li>Matrizes e sistemas de equações lineares</li>
+        <li>Determinantes</li>
+        <li>Espaços vetoriais</li>
+        <li>Transformações lineares</li>
+        <li>Valores e vetores próprios</li>
+      </ul>
+    </article>
+    <article class="area">
+      <h3>Probabilidades e Estatística</h3>
+      <div class="sub">Da probabilidade à inferência</div>
+      <ul class="topics">
+        <li>Probabilidade e probabilidade condicionada</li>
+        <li>Variáveis aleatórias e distribuições</li>
+        <li>Estimação e intervalos de confiança</li>
+        <li>Testes de hipóteses</li>
+        <li>Regressão linear</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="como">
+  <div class="section-head">COMO VAMOS TRABALHAR</div>
+  <p class="tagline">Não é revisão. É reconstrução.</p>
+  <div class="principles">
+    <div class="principle">
+      <h3>Reconstruir, não só rever</h3>
+      <p>Materiais pensados para reconstruíres cada conteúdo de raiz, passo a passo, em vez de decorares resoluções.</p>
+    </div>
+    <div class="principle">
+      <h3>Saber o que já dominas</h3>
+      <p>Checklists por tema, para veres com clareza o que está consolidado e o que ainda falta.</p>
+    </div>
+    <div class="principle">
+      <h3>Apoio direto, quando o estudo sozinho não chega</h3>
+      <p>Estudas com autonomia e, quando precisares de mais, podes contactar a Carla para combinar apoio direto.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="quem">
+  <div class="section-head">QUEM ENSINA</div>
+  <div class="about">
+    <div class="brand-mark">CN</div>
+    <div>
+      <h3>Carla Noronha</h3>
+      <p>Fundadora da CN Science Academy, licenciada em Matemática Aplicada e mestre em Bioestatística e Biometria, com cerca de 40 anos de experiência no ensino.</p>
+      <p>Criadora de um método que privilegia a compreensão dos conceitos, a construção do raciocínio matemático e a autonomia dos alunos.</p>
+      <p class="belief">Acredita que a Matemática se aprende verdadeiramente quando deixa de ser um conjunto de fórmulas e passa a fazer sentido.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contacto">
+  <div class="section-head">CONTACTO</div>
+  <div class="contact">
+    <div>
+      <h3>Fala diretamente com a Carla</h3>
+      <p>Tens dúvidas sobre o secundário, o ensino superior ou o Workspace? Escreve-nos e respondemos assim que possível.</p>
+    </div>
+    <div class="contact-actions">
+      <a class="btn-wa" href="https://wa.me/351962023448?text=Ol%C3%A1%2C%20Carla%21%20Vi%20a%20p%C3%A1gina%20de%20Universit%C3%A1rio%20da%20CN%20Science%20Academy%20e%20gostava%20de%20saber%20mais." target="_blank" rel="noopener">Falar no WhatsApp · 962 023 448</a>
+      <a class="contact-mail" href="mailto:cn.science.academy@gmail.com?subject=Universit%C3%A1rio%3A%20contacto%20atrav%C3%A9s%20do%20site%20carlanoronha.pt">cn.science.academy@gmail.com</a>
+    </div>
+  </div>
+  <a class="back" href="/">← Voltar ao início</a>
+</section>
+</main>
+
+<footer>
+  <div class="footer-brand">
+    <div class="brand-mark">CN</div>
+    <div class="footer-brand-text">
+      <div class="name">CN SCIENCE ACADEMY</div>
+      <div class="tag">FOCUS · PLAN · SUCCEED</div>
+    </div>
+  </div>
+  <div class="footer-quote">
+    “Mais do que preparar exames, quero ajudar-te a construir o teu caminho.”
+    <span class="who">CARLA NORONHA</span>
+  </div>
+  <div class="footer-rights">© 2026 · TODOS OS DIREITOS RESERVADOS</div>
+</footer>
+
+</body>
+</html>

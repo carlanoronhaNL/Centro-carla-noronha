@@ -1,0 +1,66 @@
+<title>CN Science Academy</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#F9F5EE;--fg:#10302F;--mut:#5E6F6D;--ac:#B2693B;--line:#E2D9CA}
+@media (prefers-color-scheme:dark){:root{--bg:#0E2423;--fg:#F2EBDD;--mut:#A9B8B5;--ac:#D9945F;--line:#254240}}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 Georgia,"Times New Roman",serif;display:grid;place-items:center;padding:24px max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px))}
+main{max-width:30rem;width:100%}
+.marca{font:600 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);margin:0 0 18px}
+h1{font-size:clamp(24px,6vw,30px);line-height:1.2;margin:0 0 12px;font-weight:600;text-wrap:balance}
+p{margin:0 0 16px;color:var(--mut)}
+a.btn,button{display:inline-block;font:600 15px/1 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--ac);color:#fff;border:0;border-radius:8px;padding:14px 20px;min-height:44px;text-decoration:none;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+a.txt{color:var(--fg)}
+</style>
+<main id="m" aria-live="polite">
+  <p class="marca">CN Science Academy</p>
+  <h1>A abrir a tua ficha</h1>
+  <p>Um momento.</p>
+  <noscript><p>Para abrir esta ligação, ativa o JavaScript no teu navegador ou abre <a class="txt" href="https://cn-workspace.netlify.app/">o Workspace</a> diretamente.</p></noscript>
+</main>
+<script>
+(function(){
+  var SUPA='https://pooqtnulbeorumeczlod.supabase.co';
+  var KEY='sb_publishable_uoql0kmyAgSiP-XztLnybw_Vw014Loa';
+  // Só se redireciona para estes endereços. Para usar outro, acrescenta-o aqui.
+  var HOSTS=['cn-workspace.netlify.app','carlanoronha.pt','www.carlanoronha.pt'];
+  var m=document.getElementById('m');
+  var partes=location.pathname.replace(/\/+$/,'').split('/');
+  var codigo=decodeURIComponent(partes[partes.length-1]||'');
+
+  function ecra(titulo,texto,botao){
+    m.innerHTML='<p class="marca">CN Science Academy</p><h1></h1><p></p>';
+    m.querySelector('h1').textContent=titulo;
+    m.querySelector('p:last-child').textContent=texto;
+    if(botao)m.appendChild(botao);
+  }
+  function naoDisponivel(){
+    var a=document.createElement('a');a.className='btn';a.href='https://carlanoronha.pt/';a.textContent='Ir para carlanoronha.pt';
+    ecra('Esta ligação não está disponível','Se leste o código de uma ficha em papel, fala com a professora na próxima aula.',a);
+  }
+  function semLigacao(){
+    var b=document.createElement('button');b.type='button';b.textContent='Tentar outra vez';b.onclick=abrir;
+    ecra('Não foi possível abrir','Verifica a ligação à internet e tenta outra vez.',b);
+  }
+  function destinoValido(u){
+    try{var x=new URL(u);return x.protocol==='https:'&&HOSTS.indexOf(x.hostname)>-1}catch(e){return false}
+  }
+  function abrir(){
+    if(!/^CN-[A-Z0-9]+(-[A-Z0-9]+)+$/.test(codigo)){naoDisponivel();return}
+    fetch(SUPA+'/rest/v1/qr_redirects?select=destino&ativo=eq.true&limit=1&codigo=eq.'+encodeURIComponent(codigo),
+      {headers:{apikey:KEY,Authorization:'Bearer '+KEY}})
+    .then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()})
+    .then(function(l){
+      if(l&&l.length&&destinoValido(l[0].destino)){location.replace(l[0].destino)}
+      else naoDisponivel();
+    })
+    .catch(semLigacao);
+  }
+  abrir();
+})();
+</script>
