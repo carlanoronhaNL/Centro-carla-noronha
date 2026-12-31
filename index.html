@@ -1,431 +1,669 @@
 <!DOCTYPE html>
 <html lang="pt-PT">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Carla Noronha · Exames 2026</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --cn-preto: #0A0A0A;
-      --cn-vermelho: #E63946;
-      --cn-rosa: #F0A8B0;
-      --cn-azul: #1B3A52;
-      --cn-azul-claro: #E8F0F5;
-      --cn-bege: #FAF8F5;
-      --cn-cinza-suave: #F2EFEB;
-      --cn-cinza-texto: #4A4A4A;
-      --cn-cinza-claro: #C8C2BA;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      background: var(--cn-bege);
-      color: var(--cn-preto);
-      -webkit-font-smoothing: antialiased;
-      min-height: 100vh;
-    }
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CN Science Academy · Matemática, Física e Química · Mafra e online | Carla Noronha</title>
+<meta name="description" content="Matemática, Física e Química do secundário ao superior: explicações em Mafra e online, com materiais e acompanhamento." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#0A4152" />
+<link rel="canonical" href="https://carlanoronha.pt/" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="CN Science Academy" />
+<meta property="og:locale" content="pt_PT" />
+<meta property="og:url" content="https://carlanoronha.pt/" />
+<meta property="og:title" content="CN Science Academy · Matemática, Física e Química" />
+<meta property="og:description" content="Estuda melhor. Chega mais longe. Aulas, materiais e acompanhamento que privilegiam a compreensão, a autonomia e a evolução." />
+<meta property="og:image" content="https://carlanoronha.pt/og-cn.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="CN Science Academy. Matemática, Física e Química. Focus, plan, succeed." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://carlanoronha.pt/og-cn.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "CN Science Academy",
+  "alternateName": "Carla Noronha",
+  "url": "https://carlanoronha.pt/",
+  "description": "Matemática, Física e Química do ensino secundário ao superior, com aulas, materiais e acompanhamento.",
+  "slogan": "Estuda melhor. Chega mais longe.",
+  "inLanguage": "pt-PT",
+  "address": { "@type": "PostalAddress", "addressLocality": "Mafra", "addressCountry": "PT" },
+  "founder": { "@type": "Person", "name": "Carla Noronha" },
+  "email": "cn.science.academy@gmail.com",
+  "telephone": "+351962023448",
+  "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "telephone": "+351962023448", "email": "cn.science.academy@gmail.com", "availableLanguage": "pt-PT" }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --teal: #0A4152;
+    --teal-deep: #063A49;
+    --terracotta: #C34F35;
+    --terracotta-deep: #A83E27;
+    --pink: #EAA1A2;
+    --cream: #FAF7F2;
+    --card: #FFFFFF;
+    --ink: #14262B;
+    --ink-soft: #4E5C60;
+    --line: #E4DED3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, .serif { font-family: 'Fraunces', Georgia, serif; }
+  a { color: inherit; }
+  section[id] { scroll-margin-top: 84px; }
+  :focus-visible { outline: 2.5px solid var(--terracotta); outline-offset: 3px; }
 
-    /* ========== HEADER ========== */
-    header {
-      background: var(--cn-azul);
-      color: white;
-      padding: 14px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 3px solid var(--cn-rosa);
-    }
-    .logo-row { display: flex; align-items: center; gap: 14px; }
-    .logo-cn {
-      width: 44px; height: 44px;
-      background: var(--cn-vermelho);
-      color: white;
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 800; font-size: 18px;
-      letter-spacing: 0.5px;
-      border-radius: 2px; 
-    }
-    .brand-name {
-      font-size: 18px; font-weight: 700;
-      letter-spacing: 0.5px;
-    }
-    .brand-tagline {
-      font-size: 10px; font-weight: 500;
-      color: var(--cn-rosa);
-      letter-spacing: 2px;
-      margin-top: 2px;
-    }
-    .header-right {
-      font-size: 12px; font-weight: 500;
-      color: var(--cn-rosa);
-      letter-spacing: 1.5px;
-    }
+  /* ============ HEADER ============ */
+  header {
+    background: var(--teal);
+    padding: 18px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand-mark {
+    width: 42px; height: 42px;
+    background: var(--terracotta);
+    color: white;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Fraunces', serif; font-weight: 700; font-size: 17px;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+  .brand-name { color: white; font-size: 15px; font-weight: 700; letter-spacing: 0.4px; white-space: nowrap; }
+  .brand-tag { color: var(--pink); font-size: 9px; font-weight: 600; letter-spacing: 2px; margin-top: 2px; }
+  nav { display: flex; gap: 34px; }
+  nav a {
+    color: rgba(255,255,255,0.72); text-decoration: none;
+    font-size: 14px; font-weight: 500; padding-bottom: 4px;
+    border-bottom: 2px solid transparent; transition: color 0.15s, border-color 0.15s;
+  }
+  nav a:hover, nav a.active { color: white; border-color: var(--terracotta); }
+  .head-cta {
+    background: var(--terracotta); color: white; text-decoration: none;
+    padding: 11px 20px; border-radius: 7px; font-size: 13px; font-weight: 700;
+    letter-spacing: 0.5px; white-space: nowrap; transition: background 0.15s, transform 0.15s;
+  }
+  .head-cta:hover { background: var(--terracotta-deep); transform: translateY(-1px); }
+  .head-cta .short { display: none; }
+  header :focus-visible { outline-color: white; }
 
-    /* ========== HERO ========== */
-    .hero {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 70px 24px 30px;
-      text-align: center;
-    }
-    .hero-eyebrow {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--cn-vermelho);
-      letter-spacing: 3px;
-      margin-bottom: 14px;
-    }
-    .hero-title {
-      font-size: 42px;
-      font-weight: 800;
-      color: var(--cn-preto);
-      line-height: 1.1;
-      margin-bottom: 18px;
-    }
-    .hero-title span { color: var(--cn-vermelho); }
-    .hero-sub {
-      font-size: 17px;
-      color: var(--cn-cinza-texto);
-      max-width: 620px;
-      margin: 0 auto 12px;
-      line-height: 1.5;
-    }
-    .hero-divider {
-      width: 60px; height: 3px;
-      background: var(--cn-rosa);
-      margin: 26px auto;
-      border-radius: 2px;
-    }
+  /* ============ HERO ============ */
+  .hero {
+    max-width: 1180px; margin: 0 auto;
+    padding: 64px 32px 40px;
+    display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px;
+    align-items: center;
+  }
+  .hero-eyebrow {
+    font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--ink-soft);
+    display: flex; align-items: center; gap: 12px; margin-bottom: 18px;
+  }
+  .hero-eyebrow::after { content: ''; flex: 1; max-width: 60px; height: 1px; background: var(--line); }
+  .hero h1 {
+    font-size: 52px; font-weight: 600; line-height: 1.08; color: var(--ink); margin-bottom: 22px;
+  }
+  .hero h1 em { font-style: normal; color: var(--terracotta); }
+  .hero-sub { font-size: 16px; color: var(--ink-soft); line-height: 1.65; max-width: 540px; margin-bottom: 22px; }
+  .hero-methods {
+    font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--ink-soft);
+    padding-top: 20px; border-top: 1px solid var(--line); display: inline-block;
+  }
 
-    /* ========== CARDS DE ENTRADA ========== */
-    .cards {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 20px 24px 60px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: white;
-      border-radius: 12px;
-      padding: 36px 26px 30px;
-      text-align: center;
-      cursor: pointer;
-      border: 2px solid transparent;
-      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
-      box-shadow: 0 2px 12px rgba(10,10,10,0.04);
-      position: relative;
-      overflow: hidden;
-    }
-    .card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 6px;
-      background: var(--card-accent);
-    }
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 8px 28px rgba(10,10,10,0.10);
-      border-color: var(--card-accent);
-    }
-    .card-fq    { --card-accent: var(--cn-azul); }
-    .card-mat   { --card-accent: var(--cn-vermelho); }
-    .card-ambas { --card-accent: var(--cn-rosa); }
+  .hero-visual { position: relative; aspect-ratio: 4/3; border-radius: 18px; overflow: hidden; }
+  .hero-visual svg { width: 100%; height: 100%; display: block; }
+  .hero-script {
+    position: absolute; top: 14%; right: 8%; max-width: 62%;
+    font-family: 'Caveat', cursive; font-size: 26px; color: white;
+    line-height: 1.25; text-align: right; text-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  }
 
-    .card-icon {
-      width: 56px; height: 56px;
-      display: flex; align-items: center; justify-content: center;
-      margin: 0 auto 18px;
-      font-size: 24px; font-weight: 800;
-      color: white;
-      background: var(--card-accent);
-      border-radius: 4px;
-      letter-spacing: 0.5px;
-    }
-    .card-title {
-      font-size: 22px; font-weight: 800;
-      color: var(--cn-preto);
-      margin-bottom: 8px;
-      letter-spacing: 0.3px;
-    }
-    .card-sub {
-      font-size: 13px;
-      color: var(--cn-cinza-texto);
-      margin-bottom: 22px;
-      min-height: 36px;
-    }
-    .card-cta {
-      display: inline-block;
-      padding: 10px 22px;
-      background: var(--card-accent);
-      color: white;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      border-radius: 4px;
-    }
+  /* ============ ENTRADA: CURSO DE EXAME ============ */
+  .exame-banner { max-width: 1180px; margin: 0 auto 16px; padding: 0 32px; }
+  .exame-card {
+    background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--terracotta);
+    border-radius: 14px; padding: 28px 32px;
+    display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap;
+  }
+  .exame-kicker { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; color: var(--ink-soft); margin-bottom: 10px; }
+  .exame-card h3 { font-size: 23px; font-weight: 600; line-height: 1.2; margin-bottom: 8px; }
+  .exame-card p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.6; max-width: 540px; }
+  .exame-cta {
+    background: var(--terracotta); color: white; text-decoration: none; text-align: center;
+    padding: 13px 24px; border-radius: 7px; font-size: 13px; font-weight: 700; letter-spacing: 0.5px;
+    white-space: nowrap; transition: background 0.15s, transform 0.15s;
+  }
+  .exame-cta:hover { background: var(--terracotta-deep); transform: translateY(-1px); }
 
-    /* ========== MOTTO ========== */
-    .motto {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 24px 60px;
-      text-align: center;
-      color: var(--cn-cinza-texto);
-      font-size: 14px;
-      letter-spacing: 4px;
-      font-weight: 600;
-    }
-    .motto-bar {
-      width: 24px; height: 1px;
-      background: var(--cn-cinza-claro);
-      display: inline-block;
-      vertical-align: middle;
-      margin: 0 14px;
-    }
+  /* ============ CARTÕES PRINCIPAIS (as duas portas) ============ */
+  .primary-cards {
+    max-width: 1180px; margin: 8px auto 0; padding: 0 32px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+  }
+  .pcard {
+    border-radius: 16px; padding: 38px 36px;
+    display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center;
+  }
+  .pcard-workspace { background: var(--teal); }
+  .pcard-biblioteca { background: transparent; border: 1px dashed #CFC6B6; }
+  .pcard-icon {
+    width: 52px; height: 52px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; margin-bottom: 18px;
+  }
+  .pcard-icon svg { width: 26px; height: 26px; }
+  .pcard-workspace .pcard-icon { background: var(--terracotta); color: white; }
+  .pcard-biblioteca .pcard-icon { background: var(--teal); color: white; }
+  .pcard h3 { font-size: 23px; font-weight: 600; margin-bottom: 10px; }
+  .pcard-workspace h3 { color: white; }
+  .pcard-biblioteca h3 { color: var(--ink); }
+  .pcard p { font-size: 14px; line-height: 1.55; margin-bottom: 22px; max-width: 300px; }
+  .pcard-workspace p { color: rgba(255,255,255,0.8); }
+  .pcard-biblioteca p { color: var(--ink-soft); }
+  .pcard-cta {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 22px; border-radius: 7px; font-size: 13px; font-weight: 700;
+    letter-spacing: 0.5px; cursor: pointer; border: none; font-family: inherit;
+    transition: transform 0.15s, opacity 0.15s;
+  }
+  .pcard-cta:hover { transform: translateY(-1px); opacity: 0.92; }
+  a.pcard-cta { text-decoration: none; }
+  .pcard-chip { display: inline-block; }
+  .pcard-workspace .pcard-cta { background: white; color: var(--teal); }
+  .pcard-list { border-left: 1px solid; padding-left: 24px; align-self: stretch; display: flex; flex-direction: column; justify-content: center; gap: 13px; }
+  .pcard-workspace .pcard-list { border-color: rgba(255,255,255,0.18); }
+  .pcard-biblioteca .pcard-list { border-color: var(--line); }
+  .pcard-list span {
+    font-size: 12.5px; font-weight: 700; letter-spacing: 1px;
+    display: flex; align-items: center; gap: 9px; white-space: nowrap;
+  }
+  .pcard-workspace .pcard-list span { color: rgba(255,255,255,0.92); }
+  .pcard-biblioteca .pcard-list span { color: var(--ink); }
+  .pcard-list span::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--terracotta); flex-shrink: 0; }
 
-    /* ========== FOOTER ========== */
-    footer {
-      background: var(--cn-preto);
-      color: white;
-      padding: 26px 24px;
-      text-align: center;
-      font-size: 12px;
-      letter-spacing: 2px;
-    }
-    footer .accent { color: var(--cn-vermelho); font-weight: 700; }
+  /* ============ SECÇÕES ============ */
+  .section { max-width: 1180px; margin: 0 auto; padding: 64px 32px 8px; }
+  .section-head {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 12px; font-weight: 600; letter-spacing: 2px; color: var(--ink-soft);
+    display: flex; align-items: center; gap: 12px; margin-bottom: 14px;
+  }
+  .section-head::after { content: ''; flex: 1; max-width: 50px; height: 1px; background: var(--line); }
+  .section-note { font-size: 14.5px; color: var(--ink-soft); line-height: 1.6; max-width: 560px; margin-bottom: 26px; }
 
-    /* ========== MODAL DE PASSWORD ========== */
-    .modal-bg {
-      position: fixed; inset: 0;
-      background: rgba(10,10,10,0.5);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      z-index: 1000;
-      backdrop-filter: blur(4px);
-    }
-    .modal-bg.show { display: flex; }
-    .modal {
-      background: white;
-      max-width: 420px;
-      width: 90%;
-      padding: 36px 30px 30px;
-      border-radius: 12px;
-      border-top: 6px solid var(--modal-accent, var(--cn-vermelho));
-      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-      text-align: center;
-    }
-    .modal h3 {
-      font-size: 20px;
-      font-weight: 800;
-      color: var(--cn-preto);
-      margin-bottom: 8px;
-    }
-    .modal p {
-      font-size: 14px;
-      color: var(--cn-cinza-texto);
-      margin-bottom: 22px;
-    }
-    .modal input {
-      width: 100%;
-      padding: 14px 16px;
-      font-size: 15px;
-      font-family: inherit;
-      border: 2px solid var(--cn-cinza-claro);
-      border-radius: 6px;
-      margin-bottom: 14px;
-      outline: none;
-      transition: border-color 0.18s;
-    }
-    .modal input:focus { border-color: var(--modal-accent, var(--cn-vermelho)); }
-    .modal button {
-      width: 100%;
-      padding: 13px;
-      background: var(--modal-accent, var(--cn-vermelho));
-      color: white;
-      font-weight: 700;
-      font-size: 14px;
-      letter-spacing: 1.5px;
-      border: none;
-      border-radius: 6px;
-      cursor: pointer;
-      font-family: inherit;
-      transition: opacity 0.18s;
-    }
-    .modal button:hover { opacity: 0.9; }
-    .modal-error {
-      color: var(--cn-vermelho);
-      font-size: 13px;
-      margin-top: 8px;
-      min-height: 18px;
-      font-weight: 600;
-    }
-    .modal-cancel {
-      display: block;
-      margin: 14px auto 0;
-      background: none;
-      border: none;
-      color: var(--cn-cinza-texto);
-      font-size: 12px;
-      letter-spacing: 1px;
-      cursor: pointer;
-      font-family: inherit;
-      padding: 6px;
-    }
-    .modal-cancel:hover { color: var(--cn-preto); }
+  /* ============ AS LINHAS CN ============ */
+  .lines { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .line {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 28px 26px 30px; display: flex; flex-direction: column;
+  }
+  .line.on { border-top: 4px solid var(--terracotta); }
+  .line.soon { background: transparent; border-style: dashed; border-color: #CFC6B6; }
+  .line-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+  .line-level { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; color: var(--ink-soft); }
+  .chip {
+    font-size: 10.5px; font-weight: 700; letter-spacing: 1px; white-space: nowrap;
+    padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft);
+  }
+  .chip-on { background: var(--terracotta); border-color: var(--terracotta); color: white; }
+  .line h3 { font-size: 22px; font-weight: 600; margin-bottom: 10px; }
+  .line p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+  .line-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
+  .line-tags span {
+    font-size: 11.5px; font-weight: 500; color: var(--ink-soft);
+    background: var(--cream); border: 1px solid var(--line); border-radius: 6px; padding: 4px 9px;
+  }
 
-    /* ========== RESPONSIVO ========== */
-    @media (max-width: 600px) {
-      .hero { padding-top: 50px; }
-      .hero-title { font-size: 32px; }
-      .hero-sub { font-size: 15px; }
-      .cards { grid-template-columns: 1fr; padding: 20px 16px 40px; }
-      .card { padding: 28px 22px; }
-      .brand-name { font-size: 15px; }
-      header { padding: 12px 16px; }
-      .motto { font-size: 11px; letter-spacing: 2px; }
-      .motto-bar { width: 16px; margin: 0 8px; }
-    }
-  </style>
+  .line-link { margin-top: 18px; font-size: 13px; font-weight: 700; color: var(--terracotta-deep); text-decoration: none; }
+  .line-link:hover { text-decoration: underline; }
+
+  .line-strip {
+    margin-top: 20px; padding: 16px 22px; border: 1px dashed #CFC6B6; border-radius: 12px;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  }
+  .ls-main { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+  .line-strip strong { font-family: 'Fraunces', Georgia, serif; font-size: 18px; font-weight: 600; }
+  .ls-text { font-size: 14px; color: var(--ink-soft); }
+
+  .contact {
+    display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap;
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 30px 34px;
+  }
+  .contact h3 { font-size: 22px; font-weight: 600; margin-bottom: 8px; }
+  .contact p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.6; max-width: 480px; }
+  .contact-actions { display: flex; flex-direction: column; gap: 10px; min-width: 290px; }
+  .btn-wa {
+    background: var(--terracotta); color: white; text-decoration: none; text-align: center;
+    padding: 13px 22px; border-radius: 7px; font-size: 13px; font-weight: 700; letter-spacing: 0.4px;
+    transition: background 0.15s, transform 0.15s;
+  }
+  .btn-wa:hover { background: var(--terracotta-deep); transform: translateY(-1px); }
+  .contact-mail {
+    color: var(--terracotta-deep); text-decoration: none; text-align: center; font-size: 14px; font-weight: 600;
+    padding: 11px 22px; border: 1px solid var(--line); border-radius: 7px; transition: border-color 0.15s;
+  }
+  .contact-mail:hover { border-color: var(--terracotta); }
+  @media (max-width: 860px) {
+    .contact { flex-direction: column; align-items: stretch; }
+    .contact-actions { min-width: 0; }
+  }
+  @media (max-width: 560px) {
+    .contact { padding: 24px 22px; }
+    .contact-mail { word-break: break-all; }
+  }
+
+  /* ============ SOBRE / QUEM ENSINA ============ */
+  .about {
+    display: flex; gap: 22px; align-items: flex-start;
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 28px 30px; max-width: 760px;
+  }
+  .about-photo { width: 168px; height: 210px; object-fit: cover; object-position: 50% 30%; border-radius: 12px; border: 1px solid var(--line); flex-shrink: 0; background: var(--cream); }
+  .about h3 { font-size: 21px; font-weight: 600; margin-bottom: 6px; }
+  .about p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.65; }
+  .about p + p { margin-top: 10px; }
+  .about p.belief { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 16px; color: var(--ink); margin-top: 14px; }
+  @media (max-width: 560px) {
+    .about { flex-direction: column; gap: 14px; padding: 24px 22px; }
+    .about-photo { width: 156px; height: 195px; }
+  }
+
+  /* menu com 6 itens: nos ecrãs médios os itens passam para o menu (hambúrguer) para não apertar o cabeçalho */
+  @media (max-width: 1100px) {
+    nav { display: none; }
+    .head-cta { margin-left: auto; }
+  }
+
+  /* ============ MENU PARA TELEMÓVEL (sem JavaScript; o script no fim só fecha o painel) ============ */
+  .menu { display: none; }
+  .menu summary {
+    list-style: none; cursor: pointer; width: 44px; height: 44px; border-radius: 7px;
+    border: 1px solid rgba(255,255,255,0.3);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu summary span { display: block; width: 20px; height: 2px; background: white; border-radius: 2px; transition: transform 0.15s, opacity 0.15s; }
+  .menu[open] summary span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .menu[open] summary span:nth-child(2) { opacity: 0; }
+  .menu[open] summary span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .menu-panel {
+    position: absolute; left: 0; right: 0; top: 100%;
+    background: var(--teal-deep); border-top: 1px solid rgba(255,255,255,0.14);
+    box-shadow: 0 16px 28px rgba(6,58,73,0.3); padding: 4px 20px 22px;
+  }
+  .menu-panel a { display: block; color: white; text-decoration: none; font-size: 16px; font-weight: 500; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
+  .menu-panel a.active { color: var(--pink); }
+  .menu-panel a.menu-cta { margin-top: 18px; background: var(--terracotta); border: none; border-radius: 7px; text-align: center; font-size: 13px; font-weight: 700; letter-spacing: 0.5px; padding: 14px; }
+  @media (max-width: 1100px) { .menu { display: block; } }
+
+  /* ============ FOOTER ============ */
+  footer {
+    background: var(--teal); color: white; margin-top: 40px;
+    padding: 34px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+  }
+  .footer-brand { display: flex; align-items: center; gap: 14px; }
+  .footer-brand .brand-mark { width: 48px; height: 48px; font-size: 19px; }
+  .footer-brand-text .name { font-family: 'Fraunces', serif; font-size: 19px; font-weight: 600; }
+  .footer-brand-text .tag { color: var(--pink); font-size: 9px; letter-spacing: 2px; margin-top: 2px; }
+  .footer-quote { font-family: 'Fraunces', serif; font-style: italic; font-size: 14.5px; color: rgba(255,255,255,0.88); text-align: center; max-width: 340px; line-height: 1.5; }
+  .footer-quote .who { display: block; font-style: normal; font-size: 11px; letter-spacing: 1px; color: var(--pink); margin-top: 8px; font-family: 'Inter', sans-serif; font-weight: 600; }
+  .footer-rights { font-size: 11px; color: rgba(255,255,255,0.78); letter-spacing: 0.5px; line-height: 1.8; }
+  .footer-rights a { color: rgba(255,255,255,0.8); text-decoration: underline; text-underline-offset: 3px; }
+  .footer-rights a:hover { color: white; }
+
+
+  /* ============ ACESSIBILIDADE ============ */
+  .sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .skip { position: absolute; left: -9999px; top: 8px; z-index: 200; background: white; color: var(--teal); padding: 11px 16px; border-radius: 6px; font-weight: 700; font-size: 14px; }
+  .skip:focus { left: 12px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+
+  /* ============ HERO: AS TRÊS PORTAS ============ */
+  .hero-where { font-size: 14px; color: var(--ink-soft); line-height: 1.55; margin: -6px 0 22px; }
+  .doors { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 0 0 26px; }
+  .door {
+    padding: 13px 22px; border-radius: 7px; font-size: 13px; font-weight: 700; letter-spacing: 0.5px;
+    text-decoration: none; text-align: center; transition: background 0.15s, transform 0.15s;
+  }
+  .door-main { background: var(--terracotta); color: white; }
+  .door-main:hover { background: var(--terracotta-deep); transform: translateY(-1px); }
+  .door-alt { border: 1.5px solid var(--terracotta-deep); color: var(--terracotta-deep); }
+  .door-alt:hover { background: rgba(195,79,53,0.08); }
+  .door-link { flex-basis: 100%; font-size: 14px; font-weight: 600; color: var(--teal); text-decoration: underline; text-underline-offset: 3px; margin-top: 4px; }
+  .door-link:hover { color: var(--terracotta-deep); }
+
+  /* ============ O MÉTODO ============ */
+  .metodo-lead { font-family: 'Fraunces', Georgia, serif; font-size: 24px; font-weight: 400; line-height: 1.4; max-width: 760px; margin-bottom: 16px; }
+  .metodo-body { font-size: 15px; color: var(--ink-soft); line-height: 1.7; max-width: 680px; }
+  .metodo-sub { font-size: 20px; font-weight: 600; margin: 34px 0 6px; }
+  .metodo-sub + p { font-size: 14.5px; color: var(--ink-soft); line-height: 1.6; max-width: 600px; }
+  .passos { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 18px 0 6px; }
+  .passos li { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--terracotta); border-radius: 12px; padding: 18px 16px 20px; }
+  .passos .pn { display: block; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; color: var(--terracotta-deep); margin-bottom: 6px; }
+  .passos strong { display: block; font-family: 'Fraunces', Georgia, serif; font-size: 21px; font-weight: 600; margin-bottom: 6px; }
+  .passos .q { font-size: 13.5px; color: var(--ink-soft); line-height: 1.5; }
+  .metodo-quote { border-left: 3px solid var(--terracotta); padding: 4px 0 4px 20px; margin: 30px 0 4px; max-width: 640px; }
+  .metodo-quote p:first-child { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 20px; line-height: 1.45; }
+  .metodo-quote .qsrc { font-family: 'Inter', system-ui, sans-serif; font-style: normal; color: var(--ink-soft); font-size: 12px; font-weight: 600; letter-spacing: 1px; margin: 10px 0 0; }
+  .amostras { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; max-width: 860px; margin-top: 18px; }
+  .amostras figure { margin: 0; }
+  .amostras img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+  .amostras figcaption { font-size: 13.5px; color: var(--ink-soft); line-height: 1.55; margin-top: 10px; }
+  .amostras figcaption a { color: var(--terracotta-deep); font-weight: 600; }
+  @media (max-width: 860px) {
+    .metodo-lead { font-size: 20px; }
+    .passos { grid-template-columns: repeat(2, 1fr); }
+    .amostras { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 10px; -webkit-overflow-scrolling: touch; }
+    .amostras figure { flex: 0 0 84%; scroll-snap-align: start; }
+    .doors .door { flex: 1 1 100%; }
+  }
+
+  /* ============ RESPONSIVO ============ */
+  @media (max-width: 860px) {
+    header { padding: 14px 18px; }
+    .brand-tag { display: none; }
+    .head-cta { display: none; }
+    .hero { grid-template-columns: 1fr; padding-top: 40px; }
+    .hero-visual { display: none; }
+    .hero h1 { font-size: 38px; }
+    .exame-card { flex-direction: column; align-items: stretch; gap: 22px; }
+    .primary-cards { grid-template-columns: 1fr; }
+    .pcard { grid-template-columns: 1fr; }
+    .pcard-list { border-left: none; border-top: 1px solid; padding-left: 0; padding-top: 18px; flex-direction: row; flex-wrap: wrap; }
+    .lines { grid-template-columns: 1fr; }
+    footer { flex-direction: column; text-align: center; }
+  }
+  @media (max-width: 560px) {
+    .hero, .primary-cards, .section, .exame-banner { padding-left: 20px; padding-right: 20px; }
+    .hero { padding-top: 28px; padding-bottom: 24px; }
+    .hero h1 { font-size: 34px; margin-bottom: 16px; }
+    .hero-sub { margin-bottom: 18px; }
+    .section { padding-top: 44px; }
+    .section-note { margin-bottom: 20px; }
+    .exame-card { padding: 22px 20px; gap: 18px; }
+    .pcard { padding: 24px 22px; gap: 18px; }
+    .pcard-icon { margin-bottom: 14px; }
+    .pcard p { margin-bottom: 18px; }
+    .line { padding: 24px 22px 26px; }
+    .passos .q { font-size: 13px; }
+    footer { margin-top: 28px; padding: 28px 20px; }
+    .brand-name { font-size: 14px; }
+  }
+</style>
 </head>
 <body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
 
-  <header>
-    <div class="logo-row">
-      <div class="logo-cn">CN</div>
-      <div>
-        <div class="brand-name">CARLA NORONHA</div>
-        <div class="brand-tagline">FOCUS · PLAN · SUCCEED</div>
-      </div>
+<header>
+  <div class="brand">
+    <div class="brand-mark">CN</div>
+    <div>
+      <div class="brand-name">CN SCIENCE ACADEMY</div>
+      <div class="brand-tag">FOCUS · PLAN · SUCCEED</div>
     </div>
-    <div class="header-right">EXAMES 2026</div>
-  </header>
+  </div>
+  <nav aria-label="Principal">
+    <a href="#inicio" class="active">Início</a>
+    <a href="#linhas">Linhas CN</a>
+    <a href="/exame/">Exame</a>
+    <a href="/universitario/">Universitário</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="head-cta" href="https://cn-workspace.netlify.app"><span class="long">Entrar no Workspace</span><span class="short">Entrar</span> →</a>
+  <details class="menu">
+    <summary aria-label="Abrir o menu"><span></span><span></span><span></span></summary>
+    <div class="menu-panel">
+      <a href="#inicio" class="active">Início</a>
+      <a href="#linhas">Linhas CN</a>
+      <a href="/exame/">Exame</a>
+      <a href="/universitario/">Universitário</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contacto">Contacto</a>
+      <a class="menu-cta" href="https://cn-workspace.netlify.app">Entrar no Workspace →</a>
+    </div>
+  </details>
+</header>
 
-  <section class="hero">
-    <div class="hero-eyebrow">RUMO AO EXAME NACIONAL</div>
-    <h1 class="hero-title">Preparação <span>cirúrgica</span><br>para os teus exames.</h1>
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <div>
+    <div class="hero-eyebrow">CARLA NORONHA · MAFRA · ANO LETIVO 2026 · 2027</div>
+    <h1>Estuda melhor.<br>Chega <em>mais longe.</em></h1>
     <p class="hero-sub">
-      Aqui vais encontrar os apontamentos, exercícios e materiais para a tua preparação.
-      Estuda com método. Estuda com a Carlinha.
+      Matemática, Física e Química, do ensino secundário ao superior.<br>
+      Aulas, materiais e acompanhamento que privilegiam a compreensão, a autonomia e a evolução.
     </p>
-    <div class="hero-divider"></div>
-  </section>
-
-  <section class="cards">
-    <div class="card card-fq" onclick="abrirModal('fq')">
-      <div class="card-icon">FQ</div>
-      <div class="card-title">Física e Química</div>
-      <div class="card-sub">11.º ano · Exame Nacional 25 de junho</div>
-      <span class="card-cta">ENTRAR</span>
+    <p class="hero-where">Explicações presenciais em Mafra e online.</p>
+    <div class="doors">
+      <a class="door door-main" href="/exame/">Preparação para o exame nacional →</a>
+      <a class="door door-alt" href="#metodo">Conhecer a academia</a>
+      <a class="door-link" href="https://cn-workspace.netlify.app">Já sou aluno: entrar no Workspace →</a>
     </div>
+    <div class="hero-methods">MÉTODO · PROGRESSO · ACOMPANHAMENTO</div>
+  </div>
+  <div class="hero-visual">
+    <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0A4152"/>
+          <stop offset="55%" stop-color="#3E6B6B"/>
+          <stop offset="100%" stop-color="#C34F35"/>
+        </linearGradient>
+        <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FCE8D9"/>
+          <stop offset="100%" stop-color="#EAA1A2"/>
+        </radialGradient>
+      </defs>
+      <rect width="400" height="300" fill="url(#sky)"/>
+      <circle cx="200" cy="150" r="46" fill="url(#sun)" opacity="0.92"/>
+      <path d="M0 190 Q100 165 200 185 T400 178 V300 H0 Z" fill="#083845" opacity="0.85"/>
+      <path d="M0 215 Q120 195 220 213 T400 205 V300 H0 Z" fill="#063038"/>
+    </svg>
+    <div class="hero-script">Perceber hoje,<br>mais liberdade amanhã.</div>
+  </div>
+</section>
 
-    <div class="card card-mat" onclick="abrirModal('mat')">
-      <div class="card-icon">M</div>
-      <div class="card-title">Matemática A</div>
-      <div class="card-sub">12.º ano · Exame Nacional 23 de junho</div>
-      <span class="card-cta">ENTRAR</span>
+<section aria-labelledby="entradas">
+<h2 class="sr" id="entradas">Curso de exame e Workspace</h2>
+<div class="exame-banner" id="exame">
+  <div class="exame-card">
+    <div>
+      <div class="exame-kicker">CURSO DE EXAME · 2027</div>
+      <h3>Preparação para o exame nacional</h3>
+      <p>Física e Química A (11.º ano) e Matemática A (12.º ano). Aulas online em grupos de 4 alunos, ao sábado, com início a 9 de janeiro (Matemática A) e a 16 de janeiro (Física e Química A).</p>
     </div>
+    <a class="exame-cta" href="/exame/">Ver o curso →</a>
+  </div>
+</div>
 
-    <div class="card card-ambas" onclick="abrirModal('ambas')">
-      <div class="card-icon">★</div>
-      <div class="card-title">Ambas as disciplinas</div>
-      <div class="card-sub">Acesso a FQ 11.º e Matemática A 12.º</div>
-      <span class="card-cta">ENTRAR</span>
+<div class="primary-cards">
+  <div class="pcard pcard-workspace">
+    <div>
+      <div class="pcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></div>
+      <h3>Entrar no Workspace CN</h3>
+      <p>O teu percurso de estudo: rever, praticar e acompanhar a tua evolução.</p>
+      <a class="pcard-cta" href="https://cn-workspace.netlify.app">ENTRAR →</a>
     </div>
-  </section>
-
-  <div class="motto">
-    FOCA <span class="motto-bar"></span> PLANEIA <span class="motto-bar"></span> CONQUISTA
+    <div class="pcard-list">
+      <span>ESTUDA</span><span>TREINA</span><span>ACOMPANHA</span><span>EVOLUI</span>
+    </div>
   </div>
 
-  <footer>
-    © 2026 · CENTRO <span class="accent">CARLA NORONHA</span> · TODOS OS DIREITOS RESERVADOS
-  </footer>
-
-  <!-- Modal de password -->
-  <div class="modal-bg" id="modal">
-    <div class="modal" id="modal-box">
-      <h3 id="modal-title">Acesso · FQ</h3>
-      <p id="modal-desc">Introduz a tua palavra-passe de acesso.</p>
-      <form id="modal-form" onsubmit="return verificar(event)">
-        <input type="password" id="senha" placeholder="palavra-passe" autocomplete="off" autofocus />
-        <button type="submit">CONTINUAR</button>
-        <div class="modal-error" id="erro"></div>
-      </form>
-      <button class="modal-cancel" onclick="fecharModal()">cancelar</button>
+  <div class="pcard pcard-biblioteca">
+    <div>
+      <div class="pcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.2 5.3 7.6 4.8 4 5v13c3.6-.2 6.2.3 8 1.5 1.8-1.2 4.4-1.7 8-1.5V5c-3.6-.2-6.2.3-8 1.5z"/><path d="M12 6.5v13"/></svg></div>
+      <h3>Biblioteca CN</h3>
+      <p>Cadernos, fichas, resumos e preparação para avaliação.</p>
+      <span class="chip pcard-chip">EM PREPARAÇÃO</span>
+    </div>
+    <div class="pcard-list">
+      <span>CONSULTA</span><span>REVÊ</span><span>IMPRIME</span><span>PREPARA</span>
     </div>
   </div>
+</div>
+</section>
 
-  <script>
-    // ============================================
-    // CONFIGURAÇÃO DE ACESSO
-    // ----------------------------------------------
-    // Edita as 3 palavras-passe e os 3 links abaixo
-    // quando tiveres o Google Drive pronto.
-    // ============================================
-    const ACESSOS = {
-      fq: {
-        senha: 'foton.fq',
-        url: 'https://drive.google.com/drive/folders/1mTzgrG0QCUHdpn3skPjGROCabb60FAG7',
-        titulo: 'Acesso · FQ 11.º',
-        accent: '#1B3A52'
-      },
-      mat: {
-        senha: 'deriva.mat',
-        url: 'https://drive.google.com/drive/folders/14YTANZl3CCJpIL2EgCJ2I6h3AyD7Qkmc',
-        titulo: 'Acesso · Matemática A 12.º',
-        accent: '#E63946'
-      },
-      ambas: {
-        senha: 'focus.dupla',
-        url: 'https://drive.google.com/drive/folders/1nglzMPbsl3zCVHzYeJnxOkmm9WfWuW42',
-        titulo: 'Acesso · Ambas as Disciplinas',
-        accent: '#F0A8B0'
-      }
-    };
+<section class="section" id="metodo" aria-labelledby="metodo-t">
+  <h2 class="section-head" id="metodo-t">O MÉTODO BEM EXPLICADINHO</h2>
+  <p class="metodo-lead">Na CN Science Academy, o Bem Explicadinho é a forma de ensinar: partir do que o aluno já sabe, explicar o essencial da forma mais simples possível e caminhar ao seu lado, passo a passo, para que consiga dizer «esta eu sei» e explicar porquê.</p>
+  <p class="metodo-body">A aprendizagem é organizada de forma progressiva: recupera-se o que já se sabe, vê-se a ideia, resolve-se um exemplo juntos, com as etapas à vista, e depois é a vez do aluno. No fim, uma lista simples de autoavaliação mostra onde ele já está seguro e o que ainda precisa de treinar. Não se trata de decorar: trata-se de ensinar a ver e a pensar, para que o aluno confie cada vez mais em si.</p>
 
-    let acessoAtivo = null;
+  <h3 class="metodo-sub">Quatro passos para resolver qualquer exercício</h3>
+  <p>Esta é a tua estratégia de resolução. Num teste ninguém te diz qual é o tema. Por isso, antes de escreveres, passa sempre por aqui.</p>
+  <ol class="passos">
+    <li><span class="pn" aria-hidden="true">01</span><strong>Pára</strong><span class="q">O que me pedem? O que sei?</span></li>
+    <li><span class="pn" aria-hidden="true">02</span><strong>Decide</strong><span class="q">Que ideia ou método vou usar?</span></li>
+    <li><span class="pn" aria-hidden="true">03</span><strong>Executa</strong><span class="q">Resolvo, com o raciocínio organizado.</span></li>
+    <li><span class="pn" aria-hidden="true">04</span><strong>Verifica</strong><span class="q">A resposta faz sentido? Respondi ao que me pediram?</span></li>
+  </ol>
 
-    function abrirModal(tipo) {
-      acessoAtivo = tipo;
-      const a = ACESSOS[tipo];
-      document.getElementById('modal-title').innerText = a.titulo;
-      document.getElementById('modal-box').style.setProperty('--modal-accent', a.accent);
-      document.getElementById('senha').value = '';
-      document.getElementById('erro').innerText = '';
-      document.getElementById('modal').classList.add('show');
-      setTimeout(() => document.getElementById('senha').focus(), 100);
-    }
-    function fecharModal() {
-      document.getElementById('modal').classList.remove('show');
-      acessoAtivo = null;
-    }
-    function verificar(e) {
-      e.preventDefault();
-      if (!acessoAtivo) return false;
-      const introduzida = document.getElementById('senha').value.trim();
-      const correta = ACESSOS[acessoAtivo].senha;
-      if (introduzida === correta) {
-        window.location.href = ACESSOS[acessoAtivo].url;
-      } else {
-        document.getElementById('erro').innerText = 'Palavra-passe incorreta. Tenta de novo.';
-        document.getElementById('senha').focus();
-        document.getElementById('senha').select();
-      }
-      return false;
-    }
-    document.getElementById('modal').addEventListener('click', (e) => {
-      if (e.target.id === 'modal') fecharModal();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') fecharModal();
-    });
-  </script>
+  <blockquote class="metodo-quote">
+    <p>Escreve sempre alguma coisa. Um passo certo vale mais do que uma folha em branco.</p>
+    <p class="qsrc">REGRA DE OURO · O MEU CADERNO DE FUNÇÕES, MATEMÁTICA A, 10.º ANO</p>
+  </blockquote>
+
+  <h3 class="metodo-sub">Páginas de amostra</h3>
+  <p>Duas páginas de um caderno de Física e Química A, sobre soluções.</p>
+  <div class="amostras" role="region" aria-label="Páginas de amostra do caderno de Física e Química A">
+    <figure>
+      <img src="/amostras/fq-solucoes-pagina-1.webp" width="1000" height="1468" loading="lazy" decoding="async" alt="Primeira página do caderno de Física e Química A sobre soluções. Começa com uma pergunta do dia a dia: dois copos de água com a mesma quantidade de sal, um pequeno e um grande. Qual deles sabe mais a sal? O aluno faz a sua aposta antes de continuar, depois compara os dois copos numa tabela e chega à definição de concentração.">
+      <figcaption>Começa com uma pergunta e uma aposta, antes da regra. <a href="/amostras/fq-solucoes-pagina-1.webp" target="_blank" rel="noopener">Ampliar<span class="sr"> a primeira página (abre noutra janela)</span></a></figcaption>
+    </figure>
+    <figure>
+      <img src="/amostras/fq-solucoes-pagina-3.webp" width="1000" height="991" loading="lazy" decoding="async" alt="Terceira página do mesmo caderno. «Agora és tu»: um exercício para o aluno resolver nos quatro passos, Pára, Decide, Executa e Verifica, e uma lista de autoavaliação, «Como me correu?», com três afirmações a marcar como percebi, quase ou ainda não.">
+      <figcaption>Depois é a vez do aluno, e no fim ele diz como lhe correu. <a href="/amostras/fq-solucoes-pagina-3.webp" target="_blank" rel="noopener">Ampliar<span class="sr"> a terceira página (abre noutra janela)</span></a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="linhas">
+  <h2 class="section-head">AS LINHAS CN</h2>
+  <p class="section-note">Um só espaço, vários percursos. Hoje, o secundário e as explicações de ensino superior; em preparação, a Editora CN e os cursos online gravados.</p>
+  <div class="lines">
+    <article class="line on">
+      <div class="line-top">
+        <span class="line-level">10.º · 11.º · 12.º ANO</span>
+        <span class="chip chip-on">A DECORRER</span>
+      </div>
+      <h3>Secundário</h3>
+      <p>Matemática A, Física e Química com aulas, materiais e acompanhamento ao longo do ano, no Workspace.</p>
+      <div class="line-tags">
+        <span>Mat 10 · 11 · 12</span><span>FQ 10 · 11</span><span>Física 12</span><span>Química 12</span>
+      </div>
+    </article>
+
+    <article class="line on">
+      <div class="line-top">
+        <span class="line-level">ENSINO SUPERIOR</span>
+        <span class="chip chip-on">EXPLICAÇÕES ONLINE</span>
+      </div>
+      <h3>Universitário</h3>
+      <p>Explicações online para alunos de várias universidades e apoio a frequências e exames. Os cadernos e o acompanhamento no Workspace para o ensino superior estão em preparação.</p>
+      <div class="line-tags">
+        <span>Cálculo</span><span>Álgebra</span><span>Probabilidades e Estatística</span>
+      </div>
+      <a class="line-link" href="/universitario/">Ver o que estamos a preparar →</a>
+    </article>
+
+    <article class="line soon">
+      <div class="line-top">
+        <span class="line-level">EDITORIAL</span>
+        <span class="chip">EM PREPARAÇÃO</span>
+      </div>
+      <h3>Editora CN</h3>
+      <p>Cadernos e coleções de exercícios escritos pela Carla, organizados por tema e por ano.</p>
+    </article>
+  </div>
+
+  <div class="line-strip">
+    <div class="ls-main">
+      <strong>Cursos online gravados</strong>
+      <span class="ls-text">Para estudares ao teu ritmo, a começar por Física e Química A.</span>
+    </div>
+    <span class="chip">EM PREPARAÇÃO</span>
+  </div>
+</section>
+
+<section class="section" id="sobre">
+  <h2 class="section-head">SOBRE</h2>
+  <div class="about">
+    <img class="about-photo" src="/carla-noronha.webp" width="720" height="903" loading="lazy" decoding="async" alt="Carla Noronha, criadora da CN Science Academy, numa sala de aula, em frente ao quadro.">
+    <div>
+      <h3>Carla Noronha</h3>
+      <p>Criadora da CN Science Academy, licenciada em Matemática Aplicada e mestre em Bioestatística e Biometria, com cerca de 40 anos de experiência no ensino.</p>
+      <p>Criadora do método Bem Explicadinho, privilegia a compreensão dos conceitos, a construção do raciocínio matemático e a autonomia dos alunos.</p>
+      <p class="belief">Acredita que a Matemática se aprende verdadeiramente quando deixa de ser um conjunto de fórmulas e passa a fazer sentido.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contacto">
+  <h2 class="section-head">CONTACTO</h2>
+  <div class="contact">
+    <div>
+      <h3>Fala diretamente com a Carla</h3>
+      <p>Tens dúvidas sobre o secundário, o ensino superior ou o Workspace? Escreve-nos e respondemos assim que possível. Explicações presenciais em Mafra e online.</p>
+    </div>
+    <div class="contact-actions">
+      <a class="btn-wa" href="https://wa.me/351962023448?text=Ol%C3%A1%2C%20Carla%21%20Vi%20o%20site%20da%20CN%20Science%20Academy%20e%20gostava%20de%20saber%20mais." target="_blank" rel="noopener">Falar no WhatsApp · 962 023 448</a>
+      <a class="contact-mail" href="mailto:cn.science.academy@gmail.com?subject=Contacto%20atrav%C3%A9s%20do%20site%20carlanoronha.pt">cn.science.academy@gmail.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-brand">
+    <div class="brand-mark">CN</div>
+    <div class="footer-brand-text">
+      <div class="name">CN SCIENCE ACADEMY</div>
+      <div class="tag">FOCUS · PLAN · SUCCEED</div>
+    </div>
+  </div>
+  <div class="footer-quote">
+    “Mais do que preparar exames, quero ajudar-te a construir o teu caminho.”
+    <span class="who">CARLA NORONHA</span>
+  </div>
+  <div class="footer-rights">© 2026 · TODOS OS DIREITOS RESERVADOS<br><a href="/privacidade/">Política de privacidade</a> · <a href="https://www.livroreclamacoes.pt/inicio" target="_blank" rel="noopener">Livro de Reclamações</a></div>
+</footer>
+
+<script>
+  /* fecha o menu do telemóvel ao tocar numa ligação ou em Esc; sem JavaScript, o menu continua a abrir e a fechar */
+  (function () {
+    var m = document.querySelector('.menu');
+    if (!m) return;
+    m.addEventListener('click', function (e) { if (e.target.closest('a')) m.removeAttribute('open'); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') m.removeAttribute('open'); });
+  })();
+  /* a fila de páginas de amostra só recebe foco do teclado quando tem de deslizar (ecrãs estreitos) */
+  (function () {
+    var a = document.querySelector('.amostras');
+    if (!a) return;
+    function ajusta() { if (a.scrollWidth > a.clientWidth + 1) a.setAttribute('tabindex', '0'); else a.removeAttribute('tabindex'); }
+    ajusta(); window.addEventListener('resize', ajusta);
+  })();
+</script>
 </body>
 </html>
